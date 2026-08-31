@@ -20,4 +20,4 @@ https://raw.githubusercontent.com/pxquad-github/adblock-rules/refs/heads/main/pi
 
 Obviously, these rules are tuned specifically for me and how I interact with various websites so they may be of limited use to users, but can be a starting point for making your own rule lists.
 
-Ublock can import from any web-accessible location, so hosting them on Github isn't a requirement: using cloud storage can be a quick and easy to get started.echo.lana
+Ublock can import from any web-accessible location, so hosting them on Github isn't a requirement: using cloud storage can be a quick and easy to get started.
